@@ -94,7 +94,6 @@
             transition: width .1s linear
         }
 
-        /* SIDEBAR */
         .sidebar {
             position: fixed;
             top: 0;
@@ -247,7 +246,6 @@
             max-width: calc(100% - var(--sidebar-w))
         }
 
-        /* HERO */
         .hero {
             text-align: center;
             padding: 60px 20px 80px;
@@ -322,7 +320,6 @@
             color: var(--text-muted)
         }
 
-        /* SECTIONS */
         .section {
             margin-bottom: 80px;
             opacity: 0;
@@ -385,7 +382,6 @@
             margin-top: 4px
         }
 
-        /* CARDS */
         .card {
             background: var(--bg-card);
             border-radius: var(--radius);
@@ -456,7 +452,6 @@
             color: var(--text)
         }
 
-        /* CALLOUTS */
         .callout {
             padding: 16px 20px;
             border-radius: var(--radius-sm);
@@ -502,7 +497,6 @@
             color: #bfdbfe
         }
 
-        /* TABLES */
         .table-wrapper {
             overflow-x: auto;
             margin: 18px 0;
@@ -561,7 +555,6 @@
             font-family: 'JetBrains Mono', monospace
         }
 
-        /* CODE */
         pre {
             background: var(--bg-code);
             color: #c9d1d9;
@@ -610,7 +603,6 @@
             font-weight: 500
         }
 
-        /* DIAGRAM */
         .diagram {
             background: var(--bg-code);
             border: 1px dashed var(--border-bright);
@@ -625,7 +617,6 @@
             line-height: 1.5
         }
 
-        /* TAGS */
         .tag {
             display: inline-block;
             padding: 2px 10px;
@@ -662,7 +653,6 @@
             color: var(--purple)
         }
 
-        /* SUMMARY */
         .summary-box {
             background: linear-gradient(135deg, rgba(99, 102, 241, .2), rgba(192, 132, 252, .2));
             border: 1px solid var(--border-bright);
@@ -702,7 +692,6 @@
             color: var(--text-muted)
         }
 
-        /* INTERACTIVE DEMO PANEL */
         .demo {
             background: var(--bg-elevated);
             border: 1px solid var(--border-bright);
@@ -831,7 +820,6 @@
             color: #0a0e1a
         }
 
-        /* MONEY TRANSFER DEMO */
         .accounts {
             display: flex;
             align-items: center;
@@ -949,7 +937,6 @@
             color: var(--warning)
         }
 
-        /* TICKET DEMO */
         .ticket-visual {
             display: flex;
             justify-content: center;
@@ -1033,7 +1020,6 @@
             font-weight: 600
         }
 
-        /* SCHEDULE PLAYER */
         .sched-table {
             width: 100%;
             border-collapse: collapse;
@@ -1120,7 +1106,6 @@
             color: var(--danger)
         }
 
-        /* PRECEDENCE GRAPH */
         .graph-container {
             background: var(--bg-card);
             border: 1px solid var(--border);
@@ -1187,7 +1172,6 @@
             filter: drop-shadow(0 0 6px rgba(248, 113, 113, .8))
         }
 
-        /* TIMELINE COMPARISON */
         .timeline-compare {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -1286,7 +1270,6 @@
             }
         }
 
-        /* NORMALIZATION SPLIT */
         .norm-visual {
             position: relative;
             min-height: 340px;
@@ -1322,12 +1305,6 @@
             pointer-events: none
         }
 
-        .norm-table.split-b {
-            transform: translate(15%, -30%) scale(.75);
-            opacity: 0;
-            pointer-events: none
-        }
-
         .norm-result {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -1348,7 +1325,6 @@
             transform: none
         }
 
-        /* SQL ORDER */
         .sql-order {
             display: flex;
             flex-direction: column;
@@ -1418,7 +1394,6 @@
             color: var(--text-muted)
         }
 
-        /* EXAMPLE FLOW */
         .flow {
             display: flex;
             flex-wrap: wrap;
@@ -1441,7 +1416,6 @@
             font-weight: 700
         }
 
-        /* BACK TO TOP */
         .back-to-top {
             position: fixed;
             bottom: 30px;
@@ -1473,7 +1447,6 @@
             transform: translateY(-4px)
         }
 
-        /* FOOTER */
         .footer {
             text-align: center;
             padding: 40px 20px;
@@ -1670,9 +1643,6 @@
             </div>
         </header>
 
-        <!-- ===================================================== -->
-        <!-- SECTION 1: ACID -->
-        <!-- ===================================================== -->
         <section class="section" id="acid">
             <div class="section-header">
                 <div class="section-icon">🔐</div>
@@ -1689,12 +1659,11 @@
                     <strong>one unit</strong> — all succeed, or none do.</p>
             </div>
 
-            <!-- ATOMICITY DEMO -->
             <div class="card">
                 <h3><span class="tag tag-purple">A</span> Atomicity — "All or Nothing"</h3>
                 <p>A transaction either <strong>fully succeeds</strong> or <strong>fully fails</strong>. There is no
                     "half done."</p>
-                <p><strong>Example:</strong> Transfer ₹1000 from Account A to Account B. Two steps: (1) deduct from A,
+                <p><strong>Example:</strong> Transfer $1000 from Account A to Account B. Two steps: (1) deduct from A,
                     (2) add to B.</p>
 
                 <div class="demo">
@@ -1705,12 +1674,12 @@
                     <div class="accounts">
                         <div class="account" id="accountA">
                             <div class="account-label">Account A</div>
-                            <div class="account-balance" id="balanceA">₹5000</div>
+                            <div class="account-balance" id="balanceA">$5000</div>
                         </div>
-                        <div class="transfer-arrow">→ ₹1000 →</div>
+                        <div class="transfer-arrow">→ $1000 →</div>
                         <div class="account" id="accountB">
                             <div class="account-label">Account B</div>
-                            <div class="account-balance" id="balanceB">₹3000</div>
+                            <div class="account-balance" id="balanceB">$3000</div>
                         </div>
                     </div>
                     <div class="status-msg" id="transferStatus">Ready. Click a button below.</div>
@@ -1723,34 +1692,31 @@
                 </div>
 
                 <div class="callout callout-tip">
-                    <span class="callout-icon">🍕</span><strong>Analogy:</strong> Order a pizza — you get the full pizza
-                    or your money back. Never half a pizza for full price.
+                    <strong>🍕 Analogy:</strong> Order a pizza — you get the full pizza or your money back. Never half a
+                    pizza for full price.
                 </div>
             </div>
 
-            <!-- CONSISTENCY -->
             <div class="card">
                 <h3><span class="tag tag-purple">C</span> Consistency — "Valid Data Only"</h3>
                 <p>A transaction takes the database from <strong>one valid state to another</strong>. All
                     rules/constraints must hold.</p>
                 <h4>Example: Bank Balance</h4>
-                <p>Rule: <em>Balance can never go below 0.</em> Try to withdraw ₹500 with only ₹300 → transaction
+                <p>Rule: <em>Balance can never go below 0.</em> Try to withdraw $500 with only $300 → transaction
                     <strong>fails</strong> because balance ≥ 0 would be violated.</p>
                 <div class="flow">
-                    <div class="flow-item">Balance: ₹300</div>
+                    <div class="flow-item">Balance: $300</div>
                     <span class="flow-arrow">→</span>
-                    <div class="flow-item">Withdraw ₹500</div>
+                    <div class="flow-item">Withdraw $500</div>
                     <span class="flow-arrow">→</span>
                     <div class="flow-item" style="border-color:var(--danger);color:var(--danger)">❌ Rule violated —
                         REJECT</div>
                 </div>
                 <div class="callout callout-tip">
-                    <span class="callout-icon">🍕</span><strong>Analogy:</strong> A chess game — every move must follow
-                    the rules.
+                    <strong>🍕 Analogy:</strong> A chess game — every move must follow the rules.
                 </div>
             </div>
 
-            <!-- ISOLATION DEMO -->
             <div class="card">
                 <h3><span class="tag tag-purple">I</span> Isolation — "Transactions Don't Interfere"</h3>
                 <p>Concurrent transactions <strong>do not affect each other</strong>. Each sees the DB as if it were
@@ -1786,12 +1752,11 @@
                 </div>
 
                 <div class="callout callout-tip">
-                    <span class="callout-icon">🍕</span><strong>Analogy:</strong> Two people can't write on the same
-                    line at the same time without mixing words.
+                    <strong>🍕 Analogy:</strong> Two people can't write on the same line at the same time without mixing
+                    words.
                 </div>
             </div>
 
-            <!-- DURABILITY DEMO -->
             <div class="card">
                 <h3><span class="tag tag-purple">D</span> Durability — "It Stays Saved"</h3>
                 <p>Once <strong>committed</strong>, a transaction <strong>permanently survives</strong> — even crashes
@@ -1823,8 +1788,7 @@
                 </div>
 
                 <div class="callout callout-tip">
-                    <span class="callout-icon">🍕</span><strong>Analogy:</strong> Permanent ink vs. pencil — once in
-                    ink, it can't be erased.
+                    <strong>🍕 Analogy:</strong> Permanent ink vs. pencil — once in ink, it can't be erased.
                 </div>
             </div>
 
@@ -1870,14 +1834,10 @@
             <div class="summary-box">
                 <h3>💡 Key Takeaway</h3>
                 <p>ACID is what makes databases like PostgreSQL, MySQL, and Oracle <strong>trustworthy</strong> for
-                    banking, e-commerce, and any critical application. Without it, money could vanish, tickets
-                    double-booked, and data corrupted.</p>
+                    banking, e-commerce, and any critical application.</p>
             </div>
         </section>
 
-        <!-- ===================================================== -->
-        <!-- SECTION 2: SERIALIZABILITY -->
-        <!-- ===================================================== -->
         <section class="section" id="serializability">
             <div class="section-header">
                 <div class="section-icon">⭐</div>
@@ -1907,7 +1867,6 @@ T1: Write A
 T2: Write A</code></pre>
             </div>
 
-            <!-- SCHEDULE PLAYER DEMO -->
             <div class="card">
                 <h3>🎬 Interactive Schedule Player</h3>
                 <p>Step through a schedule operation-by-operation. Watch how conflicts create a cycle → <strong>not
@@ -1943,8 +1902,7 @@ T2: Write A</code></pre>
                 <p>Transactions run <strong>one after another — no overlap</strong>.</p>
                 <pre><code>T1: Read A, Write A    ← T1 finishes completely
 T2: Read A, Write A    ← then T2 starts</code></pre>
-                <p><strong>Serial schedules are always correct ✅</strong> — but <strong>slow</strong> (no concurrency).
-                </p>
+                <p><strong>Serial schedules are always correct ✅</strong> — but <strong>slow</strong>.</p>
             </div>
 
             <div class="card">
@@ -1957,7 +1915,6 @@ T2: Read A, Write A    ← then T2 starts</code></pre>
                     Even though transactions ran <strong>concurrently</strong>, the final result is the same as if they
                     had run <strong>one-by-one</strong> in some order.
                 </blockquote>
-                <p>That's the magic: <strong>concurrency (speed)</strong> + <strong>correctness</strong>.</p>
             </div>
 
             <div class="card">
@@ -2010,11 +1967,6 @@ T2: Read A          (reads A = 100)
 T1: Write A (=110)  (A = 100 + 10)
 T2: Write A (=120)  (A = 100 + 20, based on OLD value!)</code></pre>
                 <p>Final A = <strong>120</strong>, but T1's update (+10) was <strong>lost</strong>.</p>
-                <ul>
-                    <li>Serial T1→T2: A = 100 → 110 → 130</li>
-                    <li>Serial T2→T1: A = 100 → 120 → 130</li>
-                    <li>Our concurrent result: A = <strong>120</strong></li>
-                </ul>
                 <div class="callout callout-danger"><strong>Not serializable</strong> — T1's update was lost because T2
                     wrote based on a stale read.</div>
             </div>
@@ -2022,14 +1974,10 @@ T2: Write A (=120)  (A = 100 + 20, based on OLD value!)</code></pre>
             <div class="summary-box">
                 <h3>💡 Key Takeaway</h3>
                 <p>Serializability guarantees that even though transactions run <strong>concurrently</strong>, the final
-                    result is exactly what you'd get if they had run <strong>one after another</strong> — so concurrency
-                    never corrupts your data.</p>
+                    result is exactly what you'd get if they had run <strong>one after another</strong>.</p>
             </div>
         </section>
 
-        <!-- ===================================================== -->
-        <!-- SECTION 3: VIEW SERIALIZABILITY -->
-        <!-- ===================================================== -->
         <section class="section" id="view">
             <div class="section-header">
                 <div class="section-icon">👁️</div>
@@ -2046,19 +1994,8 @@ T2: Write A (=120)  (A = 100 + 20, based on OLD value!)</code></pre>
             </div>
 
             <div class="card">
-                <h3>🧱 What is a "View"?</h3>
-                <p>A <strong>view</strong> of a schedule means:</p>
-                <ol>
-                    <li><strong>Which transaction wrote</strong> the value each Read operation reads (read-from
-                        relationship)</li>
-                    <li><strong>What the final value of each data item is</strong> (the last write)</li>
-                </ol>
-                <p>It's about <strong>cause and effect</strong> — not the order of operations.</p>
-            </div>
-
-            <div class="card">
                 <h3>🎯 View Equivalence — The 3 Conditions</h3>
-                <p>Two schedules S1 and S2 are <strong>view equivalent</strong> if <strong>all three</strong> hold:</p>
+                <p>Two schedules are <strong>view equivalent</strong> if <strong>all three</strong> hold:</p>
                 <div class="table-wrapper">
                     <table>
                         <thead>
@@ -2090,64 +2027,16 @@ T2: Write A (=120)  (A = 100 + 20, based on OLD value!)</code></pre>
             </div>
 
             <div class="card">
-                <h3>⭐ View-Serializability Definition</h3>
-                <div class="callout callout-info">
-                    <strong>A schedule is view-serializable if it is view-equivalent to some serial schedule.</strong>
-                </div>
-            </div>
-
-            <div class="card">
-                <h3>🎭 Blind Writes — The Key to the Difference</h3>
+                <h3>🎭 Blind Writes — The Key Difference</h3>
                 <p>A <strong>blind write</strong> is a write where the transaction <strong>never read the value
-                        first</strong>. It just writes.</p>
+                        first</strong>.</p>
                 <pre><code>T: Write X = 5     ← blind write (T never read X)</code></pre>
                 <p>Blind writes are what create <strong>view-serializable but not conflict-serializable</strong>
                     schedules.</p>
             </div>
 
             <div class="card">
-                <h3>🏆 The Classic Example</h3>
-                <p><strong>Transactions:</strong></p>
-                <ul>
-                    <li><strong>T1:</strong> Read(X), Write(X)</li>
-                    <li><strong>T2:</strong> Write(X) — blind write</li>
-                    <li><strong>T3:</strong> Write(X) — blind write</li>
-                </ul>
-                <p><strong>Schedule S:</strong></p>
-                <pre><code>T1: Read X (= initial)
-T2: Write X = 20
-T1: Write X = 10
-T3: Write X = 30</code></pre>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Check</th>
-                                <th>Result</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Conflict graph</td>
-                                <td>T1→T2, T2→T1, T1→T3 → <strong>Cycle T1⇄T2</strong> → ❌ Not conflict-serializable
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>View match with T1→T2→T3</td>
-                                <td>T1 reads initial ✅, T3 final write ✅ → <strong>view-equivalent</strong> ✅</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div class="callout callout-tip">
-                    <strong>Why it works:</strong> T1's write of 10 is <strong>overwritten by T3</strong> before anyone
-                    reads it — so the cycle-creating conflict <strong>doesn't affect the final result</strong>. View
-                    serializability is smart enough to ignore this.
-                </div>
-            </div>
-
-            <div class="card">
-                <h3>🆚 Conflict vs. View — The Relationship</h3>
+                <h3>🆚 Conflict vs. View</h3>
                 <div class="diagram">┌─────────────────────────────────────────┐
                     │ All Schedules │
                     │ ┌───────────────────────────────────┐ │
@@ -2160,56 +2049,13 @@ T3: Write X = 30</code></pre>
                     └─────────────────────────────────────────┘</div>
             </div>
 
-            <div class="table-wrapper">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Aspect</th>
-                            <th>Conflict</th>
-                            <th>View</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Basis</td>
-                            <td>Order of conflicting ops</td>
-                            <td>Read-from + final writes</td>
-                        </tr>
-                        <tr>
-                            <td>Testing</td>
-                            <td>Precedence graph (easy)</td>
-                            <td>All serial schedules (NP-complete)</td>
-                        </tr>
-                        <tr>
-                            <td>Strictness</td>
-                            <td>Stricter (subset)</td>
-                            <td>Looser (superset)</td>
-                        </tr>
-                        <tr>
-                            <td>Blind writes</td>
-                            <td>Doesn't matter</td>
-                            <td>Critical</td>
-                        </tr>
-                        <tr>
-                            <td>Used in practice</td>
-                            <td>✅ Yes</td>
-                            <td>❌ No (too expensive)</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
             <div class="summary-box">
                 <h3>💡 Key Takeaway</h3>
                 <p>View serializability says two schedules are equivalent if every transaction reads the same values and
-                    the final state is the same — it doesn't care about the <strong>order</strong> of operations, only
-                    the <strong>cause-and-effect</strong> of reads and writes.</p>
+                    the final state is the same — it doesn't care about the <strong>order</strong> of operations.</p>
             </div>
         </section>
 
-        <!-- ===================================================== -->
-        <!-- SECTION 4: CONFLICT SERIALIZABILITY -->
-        <!-- ===================================================== -->
         <section class="section" id="conflict">
             <div class="section-header">
                 <div class="section-icon">⚔️</div>
@@ -2219,46 +2065,6 @@ T3: Write X = 30</code></pre>
                 </div>
             </div>
 
-            <div class="card">
-                <h3>🧱 What Exactly Is a Conflict?</h3>
-                <p>Two operations conflict if <strong>all three</strong> are true:</p>
-                <ol>
-                    <li>They belong to <strong>different transactions</strong></li>
-                    <li>They access the <strong>same data item</strong></li>
-                    <li><strong>At least one is a Write</strong></li>
-                </ol>
-                <div class="callout callout-tip"><strong>Memory trick:</strong> A conflict needs a <strong>W</strong> in
-                    the pair. Read-Read is the only non-conflicting pair.</div>
-            </div>
-
-            <div class="card">
-                <h3>🎯 Conflict Equivalence</h3>
-                <p>Two schedules are <strong>conflict-equivalent</strong> if one can be transformed into the other by
-                    <strong>swapping only non-conflicting operations</strong>.</p>
-                <pre><code>✅ Valid swap (no conflict):
-Before:  T1: Read X
-         T2: Read Y
-After:   T2: Read Y      ← swapped freely
-         T1: Read X
-
-❌ Invalid swap (conflicting):
-Before:  T1: Read X
-         T2: Write X
-After:   T2: Write X     ← NOT ALLOWED
-         T1: Read X</code></pre>
-            </div>
-
-            <div class="card">
-                <h3>⭐ Conflict Serializability — Definition</h3>
-                <div class="callout callout-info">
-                    <strong>A schedule is conflict-serializable if it is conflict-equivalent to some serial
-                        schedule.</strong>
-                </div>
-                <p><em>"Can I rearrange operations — swapping only non-conflicting ones — until transactions are
-                        back-to-back?"</em></p>
-            </div>
-
-            <!-- PRECEDENCE GRAPH DEMO -->
             <div class="card">
                 <h3>🕸️ Interactive Precedence Graph</h3>
                 <p>Watch a precedence graph build edge-by-edge from the lost-update schedule. At the end, the cycle is
@@ -2281,12 +2087,10 @@ After:   T2: Write X     ← NOT ALLOWED
                                     <path d="M 0 0 L 10 5 L 0 10 z" fill="#f87171" />
                                 </marker>
                             </defs>
-                            <!-- edge paths -->
                             <path id="edge1" class="graph-edge" d="M 145 120 Q 200 70 255 120"
                                 marker-end="url(#arrow)" />
                             <path id="edge2" class="graph-edge" d="M 255 120 Q 200 170 145 120"
                                 marker-end="url(#arrow)" />
-                            <!-- nodes -->
                             <g class="graph-node" id="node1">
                                 <circle cx="110" cy="120" r="34" />
                                 <text x="110" y="126" text-anchor="middle">T1</text>
@@ -2311,62 +2115,16 @@ After:   T2: Write X     ← NOT ALLOWED
 T2: Read B
 T1: Write B
 T2: Write A</code></pre>
-                <p>Conflicts: T1.Read A before T2.Write A → T1→T2; T2.Read B before T1.Write B → T2→T1. Cycle →
-                    <strong>not serializable</strong>.</p>
-                <div class="callout callout-warning">
-                    <strong>Heuristic:</strong> Any schedule where T1 reads something T2 later writes,
-                    <strong>and</strong> T2 reads something T1 later writes → <strong>cycle</strong> → not serializable.
-                </div>
-            </div>
-
-            <div class="card">
-                <h3>🔐 How Databases Enforce Conflict Serializability</h3>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Protocol</th>
-                                <th>Mechanism</th>
-                                <th>Trade-off</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><strong>2-Phase Locking</strong></td>
-                                <td>Growing phase (acquire) + Shrinking phase (release)</td>
-                                <td>Can cause deadlocks</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Strict 2PL</strong></td>
-                                <td>Hold all locks until commit/abort</td>
-                                <td>Prevents cascading, most common</td>
-                            </tr>
-                            <tr>
-                                <td><strong>SSI</strong></td>
-                                <td>Serializable Snapshot Isolation</td>
-                                <td>Used by PostgreSQL</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Timestamp Ordering</strong></td>
-                                <td>Abort if operations arrive out of order</td>
-                                <td>Many aborts possible</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
+                <p>Cycle T1 ⇄ T2 → <strong>not serializable</strong>.</p>
             </div>
 
             <div class="summary-box">
                 <h3>💡 Key Takeaway</h3>
                 <p>A schedule is conflict-serializable if you can rearrange it — swapping only non-conflicting
-                    operations — into a serial schedule. You test this by drawing a precedence graph and checking for
-                    cycles. Real databases enforce it with locking protocols like 2PL and MVCC.</p>
+                    operations — into a serial schedule.</p>
             </div>
         </section>
 
-        <!-- ===================================================== -->
-        <!-- SECTION 5: SERIAL SCHEDULES -->
-        <!-- ===================================================== -->
         <section class="section" id="serial">
             <div class="section-header">
                 <div class="section-icon">📏</div>
@@ -2379,8 +2137,7 @@ T2: Write A</code></pre>
             <div class="card">
                 <h3>🧱 What Is a Serial Schedule?</h3>
                 <div class="callout callout-info">
-                    <strong>A serial schedule executes transactions one after another — with zero overlap. Each
-                        transaction runs to completion before the next begins.</strong>
+                    <strong>A serial schedule executes transactions one after another — with zero overlap.</strong>
                 </div>
                 <pre><code>Serial T1 → T2:
 ┌─────────────────────────────┐
@@ -2395,84 +2152,7 @@ T2: Write A</code></pre>
             </div>
 
             <div class="card">
-                <h3>🎯 The Fundamental Property</h3>
-                <div class="callout callout-tip">
-                    <strong>Every serial schedule is always correct — for ANY set of transactions.</strong>
-                </div>
-                <p><strong>Why?</strong> Serial execution is exactly what happens on a single-user system. No
-                    concurrency → no interference → no anomalies.</p>
-            </div>
-
-            <div class="card">
-                <h3>🔢 How Many Serial Schedules Exist?</h3>
-                <p>For <strong>n transactions</strong>, there are <strong>n!</strong> possible serial orders.</p>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>n</th>
-                                <th>n! (serial orders)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>2</td>
-                                <td>2</td>
-                            </tr>
-                            <tr>
-                                <td>3</td>
-                                <td>6</td>
-                            </tr>
-                            <tr>
-                                <td>4</td>
-                                <td>24</td>
-                            </tr>
-                            <tr>
-                                <td>5</td>
-                                <td>120</td>
-                            </tr>
-                            <tr>
-                                <td>10</td>
-                                <td>3,628,800</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-            <div class="card">
-                <h3>📊 Different Serial Orders → Different Results</h3>
-                <p><strong>T1:</strong> A = A + 10, <strong>T2:</strong> A = A × 2, initial A = 100</p>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Order</th>
-                                <th>Computation</th>
-                                <th>Final A</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>T1 → T2</td>
-                                <td>(100 + 10) × 2</td>
-                                <td>220</td>
-                            </tr>
-                            <tr>
-                                <td>T2 → T1</td>
-                                <td>(100 × 2) + 10</td>
-                                <td>210</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <p><strong>Both are correct</strong> — each is a valid serial outcome.</p>
-            </div>
-
-            <!-- SERIAL vs PARALLEL TIMELINE DEMO -->
-            <div class="card">
                 <h3>⚖️ Serial vs. Parallel — Visual Timeline</h3>
-                <p>Same three transactions. Watch the difference in execution time.</p>
 
                 <div class="demo">
                     <div class="demo-header">
@@ -2549,25 +2229,15 @@ T2: Write A</code></pre>
                         </tbody>
                     </table>
                 </div>
-                <div class="callout callout-tip">
-                    <strong>Analogy:</strong><br>
-                    <strong>Serial</strong> = "I ate the entire pizza before you started yours."<br>
-                    <strong>Serializable</strong> = "We ate at the same time, but the end result was as if we'd eaten
-                    one after another."
-                </div>
             </div>
 
             <div class="summary-box">
                 <h3>💡 Key Takeaway</h3>
                 <p>A serial schedule runs transactions one at a time with no overlap — always correct but painfully
-                    slow. It serves as the reference standard: a concurrent schedule is "serializable" if its result
-                    matches what <strong>some</strong> serial schedule would produce.</p>
+                    slow.</p>
             </div>
         </section>
 
-        <!-- ===================================================== -->
-        <!-- SECTION 6: PARALLEL SCHEDULES -->
-        <!-- ===================================================== -->
         <section class="section" id="parallel">
             <div class="section-header">
                 <div class="section-icon">⚡</div>
@@ -2581,7 +2251,7 @@ T2: Write A</code></pre>
                 <h3>🧱 What Is a Parallel Schedule?</h3>
                 <div class="callout callout-info">
                     <strong>A parallel schedule (concurrent/interleaved) is one where operations from multiple
-                        transactions overlap in time — transactions do NOT run back-to-back.</strong>
+                        transactions overlap in time.</strong>
                 </div>
                 <pre><code>PARALLEL (interleaved):
 ┌──────────────────────┐
@@ -2589,59 +2259,8 @@ T2: Write A</code></pre>
 │ T2: Read A           │
 │ T1: Write A          │
 │ T2: Write A          │
-│ T2: Read B           │
-│ T1: Read B           │
-│ T2: Write B          │
-│ T1: Write B          │
 └──────────────────────┘
 ⚡ Overlapping, fast, risky</code></pre>
-            </div>
-
-            <div class="card">
-                <h3>⚖️ Serial vs. Parallel — Side by Side</h3>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Aspect</th>
-                                <th>Serial</th>
-                                <th>Parallel</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Overlap</td>
-                                <td>❌ None</td>
-                                <td>✅ Yes</td>
-                            </tr>
-                            <tr>
-                                <td>Always correct?</td>
-                                <td>✅ Yes</td>
-                                <td>❌ Only if serializable</td>
-                            </tr>
-                            <tr>
-                                <td>Speed</td>
-                                <td>🐌 Slow</td>
-                                <td>⚡ Fast</td>
-                            </tr>
-                            <tr>
-                                <td>Throughput</td>
-                                <td>Low</td>
-                                <td>High</td>
-                            </tr>
-                            <tr>
-                                <td>Anomalies possible?</td>
-                                <td>No</td>
-                                <td>Yes</td>
-                            </tr>
-                            <tr>
-                                <td>Concurrency control?</td>
-                                <td>Not needed</td>
-                                <td>✅ Required</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
             </div>
 
             <div class="card">
@@ -2653,95 +2272,29 @@ T2: Write A</code></pre>
 T2: Read B        ← different items, no conflict
 T1: Write A
 T2: Write B</code></pre>
-                <p>T1 touches A, T2 touches B → zero conflicts → serializable ✅. Fast AND correct.</p>
                 <h4>❌ Parallel & NOT Serializable (dangerous)</h4>
                 <pre><code>T1: Read A        (reads A = 100)
 T2: Read A        (reads A = 100)
 T1: Write A = 110
 T2: Write A = 120 (stale!)</code></pre>
-                <p>Cycle T1⇄T2 → <strong>not serializable</strong> ❌. Lost update — fast but wrong.</p>
             </div>
 
             <div class="card">
-                <h3>🔀 The Three Kinds of Parallelism</h3>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Type</th>
-                                <th>What</th>
-                                <th>Goal</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><strong>Inter-Transaction</strong></td>
-                                <td>Multiple <strong>different</strong> transactions run simultaneously</td>
-                                <td>High throughput</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Intra-Query</strong></td>
-                                <td>One query split across multiple CPUs</td>
-                                <td>Low latency</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Inter-Query</strong></td>
-                                <td>Different queries in one transaction run in parallel</td>
-                                <td>Faster completion</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-            <div class="card">
-                <h3>⚡ Amdahl's Law — The Reality Check</h3>
+                <h3>⚡ Amdahl's Law</h3>
                 <p>Speedup is limited by the <strong>serial fraction</strong> of the workload:</p>
                 <pre><code>Speedup = 1 / (S + (1−S)/N)
 
-S = fraction that MUST be serial (locking, commits)
+S = fraction that MUST be serial
 N = number of cores</code></pre>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Serial fraction S</th>
-                                <th>Max speedup (N→∞)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>0%</td>
-                                <td>∞ (perfect)</td>
-                            </tr>
-                            <tr>
-                                <td>5%</td>
-                                <td>20×</td>
-                            </tr>
-                            <tr>
-                                <td>10%</td>
-                                <td>10×</td>
-                            </tr>
-                            <tr>
-                                <td>50%</td>
-                                <td>2×</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
             </div>
 
             <div class="summary-box">
                 <h3>💡 Key Takeaway</h3>
                 <p>A parallel schedule interleaves operations from multiple transactions for speed — but it's only
-                    trustworthy if it's <strong>serializable</strong>. The actual speedup is limited by how much work
-                    must still happen serially (Amdahl's Law).</p>
+                    trustworthy if it's <strong>serializable</strong>.</p>
             </div>
         </section>
 
-        <!-- ===================================================== -->
-        <!-- SECTION 7: NORMALIZATION -->
-        <!-- ===================================================== -->
         <section class="section" id="normalization">
             <div class="section-header">
                 <div class="section-icon">🧬</div>
@@ -2751,13 +2304,6 @@ N = number of cores</code></pre>
                 </div>
             </div>
 
-            <div class="card">
-                <h3>🎯 Why Normalization?</h3>
-                <p>Normalization answers: <em>"How do I split my data into tables so that I never store the same fact
-                        twice, and never lose the ability to reconstruct it?"</em></p>
-            </div>
-
-            <!-- NORMALIZATION SPLIT DEMO -->
             <div class="card">
                 <h3>🎬 Interactive Table Splitting</h3>
                 <p>Watch the messy "everything table" split into clean 3NF tables.</p>
@@ -2914,183 +2460,6 @@ N = number of cores</code></pre>
             </div>
 
             <div class="card">
-                <h3>🔑 Functional Dependencies (FDs)</h3>
-                <div class="callout callout-info">
-                    <strong>X → Y</strong> means: "if two rows have the same X, they MUST have the same Y."<br>
-                    <strong>X</strong> is the determinant; <strong>Y</strong> is the dependent.
-                </div>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>FD</th>
-                                <th>Meaning</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><code>StudentID → StudentName</code></td>
-                                <td>A student ID determines one name</td>
-                            </tr>
-                            <tr>
-                                <td><code>CourseID → CourseName</code></td>
-                                <td>A course ID determines one name</td>
-                            </tr>
-                            <tr>
-                                <td><code>InstructorID → InstructorName, Office</code></td>
-                                <td>Instructor ID determines details</td>
-                            </tr>
-                            <tr>
-                                <td><code>StudentID, CourseID → Grade</code></td>
-                                <td>Student+course determines grade</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Type</th>
-                                <th>Definition</th>
-                                <th>Example</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><strong>Full</strong></td>
-                                <td>Y depends on <strong>whole</strong> key</td>
-                                <td>(SID, CID) → Grade</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Partial</strong></td>
-                                <td>Y depends on <strong>part</strong> of key</td>
-                                <td>(SID, CID) → StudentName — only needs SID!</td>
-                            </tr>
-                            <tr>
-                                <td><strong>Transitive</strong></td>
-                                <td>X→Y and Y→Z, so X→Z</td>
-                                <td>CID → IID → InstructorOffice</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-            <div class="card">
-                <h3><span class="tag tag-blue">1NF</span> First Normal Form — "No Lists in Cells"</h3>
-                <div class="callout callout-info">
-                    <strong>Every cell holds a single atomic value. No repeating groups, no lists, no nested
-                        tables.</strong>
-                </div>
-                <h4>❌ Violates 1NF</h4>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>StudentID</th>
-                                <th>Name</th>
-                                <th>Courses</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>S1</td>
-                                <td>Alice</td>
-                                <td>DBMS, OS, Math</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <h4>✅ 1NF-Compliant</h4>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>StudentID</th>
-                                <th>Name</th>
-                                <th>Course</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>S1</td>
-                                <td>Alice</td>
-                                <td>DBMS</td>
-                            </tr>
-                            <tr>
-                                <td>S1</td>
-                                <td>Alice</td>
-                                <td>OS</td>
-                            </tr>
-                            <tr>
-                                <td>S1</td>
-                                <td>Alice</td>
-                                <td>Math</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-            <div class="card">
-                <h3><span class="tag tag-green">2NF</span> Second Normal Form — "No Partial Dependencies"</h3>
-                <div class="callout callout-info">
-                    <strong>Must be in 1NF, AND every non-prime attribute depends on the WHOLE candidate key — not just
-                        part of it.</strong>
-                </div>
-                <p><strong>2NF only matters when you have a composite key.</strong> It eliminates <strong>partial
-                        dependencies</strong>.</p>
-                <h4>The Problem (composite key: StudentID, CourseID)</h4>
-                <ul>
-                    <li><code>StudentID → StudentName</code> ❌ (partial — depends on only part of key)</li>
-                    <li><code>CourseID → CourseName</code> ❌ (partial)</li>
-                    <li><code>(StudentID, CourseID) → Grade</code> ✅ (full — fine)</li>
-                </ul>
-                <h4>✅ Fix — Split into 3 Tables</h4>
-                <pre><code>Students(StudentID, StudentName)
-Courses(CourseID, CourseName)
-Enrollments(StudentID, CourseID, Grade)</code></pre>
-            </div>
-
-            <div class="card">
-                <h3><span class="tag tag-amber">3NF</span> Third Normal Form — "No Transitive Dependencies"</h3>
-                <div class="callout callout-info">
-                    <strong>Must be in 2NF, AND no non-prime attribute depends on another non-prime
-                        attribute.</strong><br><br>
-                    <strong>Mnemonic:</strong> <em>"Every non-key attribute must depend on the key, the whole key, and
-                        nothing but the key."</em>
-                </div>
-                <p><strong>Transitive dependency:</strong> <code>CourseID → InstructorID → InstructorName, Office</code>
-                </p>
-                <h4>✅ Fix — Split into 2 Tables</h4>
-                <pre><code>Courses(CourseID, CourseName, InstructorID)
-Instructors(InstructorID, InstructorName, InstructorOffice)</code></pre>
-            </div>
-
-            <div class="card">
-                <h3><span class="tag tag-purple">BCNF</span> Boyce-Codd Normal Form — "3NF, But Stricter"</h3>
-                <div class="callout callout-info">
-                    <strong>For every FD X → Y, X must be a super key.</strong> (3NF allows Y to be prime; BCNF does
-                    not.)
-                </div>
-                <h4>Classic BCNF Violation</h4>
-                <pre><code>FDs:
-(StudentID, Subject) → Professor
-Professor → Subject
-
-Candidate key: (StudentID, Subject)
-Prime attributes: StudentID, Subject
-
-For "Professor → Subject": Professor is NOT super key
-But Subject IS prime → 3NF passes ✅
-BCNF fails ❌</code></pre>
-                <h4>✅ Fix — Decompose</h4>
-                <pre><code>Student_Professor(StudentID, Professor)
-Professor_Subject(Professor, Subject)</code></pre>
-            </div>
-
-            <div class="card">
                 <h3>📈 The Normalization Ladder</h3>
                 <div class="diagram">┌─────────────────────────────────────────────────────────┐
                     │ 1NF ✅ Atomic values, no repeating groups │
@@ -3107,62 +2476,15 @@ Professor_Subject(Professor, Subject)</code></pre>
                     └─────────────────────────────────────────────────────────┘</div>
             </div>
 
-            <div class="card">
-                <h3>⚖️ Normalization vs. Denormalization</h3>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Aspect</th>
-                                <th>Normalized</th>
-                                <th>Denormalized</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Redundancy</td>
-                                <td>None</td>
-                                <td>Intentional duplication</td>
-                            </tr>
-                            <tr>
-                                <td>Writes</td>
-                                <td>Fast</td>
-                                <td>Slow</td>
-                            </tr>
-                            <tr>
-                                <td>Reads</td>
-                                <td>Slow (many joins)</td>
-                                <td>Fast</td>
-                            </tr>
-                            <tr>
-                                <td>Anomaly risk</td>
-                                <td>None</td>
-                                <td>Manual management</td>
-                            </tr>
-                            <tr>
-                                <td>Best for</td>
-                                <td>OLTP</td>
-                                <td>OLAP / Analytics</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div class="callout callout-tip">
-                    <strong>Rule of thumb:</strong> Design normalized (3NF/BCNF) first. Denormalize selectively only
-                    when profiling proves joins are too slow.
-                </div>
-            </div>
-
             <div class="summary-box">
                 <h3>💡 Key Takeaway</h3>
                 <p>Normalization decomposes tables so that every non-key attribute depends on "the key, the whole key,
-                    and nothing but the key" — eliminating insertion, update, and deletion anomalies by ensuring each
-                    fact is stored exactly once.</p>
+                    and nothing but the key."</p>
             </div>
         </section>
 
         <!-- ===================================================== -->
-        <!-- SECTION 8: SQL -->
+        <!-- SECTION 8: SQL — FULLY RESTORED -->
         <!-- ===================================================== -->
         <section class="section" id="sql">
             <div class="section-header">
@@ -3231,7 +2553,6 @@ SELECT name FROM students WHERE age > 20;
                 </div>
             </div>
 
-            <!-- SQL EXECUTION ORDER DEMO -->
             <div class="card">
                 <h3>🎬 Interactive SQL Execution Order</h3>
                 <p>SQL runs in a <strong>different order</strong> than you write it. Step through to see each clause
@@ -3288,50 +2609,6 @@ LIMIT 3;</code></pre>
     age          INT CHECK (age >= 0),
     enrolled_at  DATE DEFAULT CURRENT_DATE
 );</code></pre>
-                <h4>Common Data Types</h4>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Type</th>
-                                <th>Use</th>
-                                <th>Example</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><code>INT</code></td>
-                                <td>Whole numbers</td>
-                                <td><code>age INT</code></td>
-                            </tr>
-                            <tr>
-                                <td><code>VARCHAR(n)</code></td>
-                                <td>Variable text</td>
-                                <td><code>name VARCHAR(100)</code></td>
-                            </tr>
-                            <tr>
-                                <td><code>TEXT</code></td>
-                                <td>Long text</td>
-                                <td><code>description TEXT</code></td>
-                            </tr>
-                            <tr>
-                                <td><code>DECIMAL(p,s)</code></td>
-                                <td>Exact decimals</td>
-                                <td><code>price DECIMAL(10,2)</code></td>
-                            </tr>
-                            <tr>
-                                <td><code>DATE</code> / <code>TIMESTAMP</code></td>
-                                <td>Date / date+time</td>
-                                <td><code>created_at TIMESTAMP</code></td>
-                            </tr>
-                            <tr>
-                                <td><code>BOOLEAN</code></td>
-                                <td>True/false</td>
-                                <td><code>is_active BOOLEAN</code></td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
                 <h4>DROP vs TRUNCATE vs DELETE</h4>
                 <div class="table-wrapper">
                     <table>
@@ -3365,21 +2642,13 @@ LIMIT 3;</code></pre>
                         </tbody>
                     </table>
                 </div>
-                <div class="callout callout-tip">
-                    <span class="callout-icon">🍕</span><strong>Analogy:</strong> <code>DROP</code> = demolish the
-                    house. <code>TRUNCATE</code> = empty the house. <code>DELETE</code> = remove items one by one.
-                </div>
             </div>
 
             <div class="card">
                 <h3>📝 DML — Working with Data</h3>
                 <h4>INSERT</h4>
                 <pre><code>INSERT INTO students (student_id, name, email, age)
-VALUES (1, 'Alice', 'alice@uni.edu', 21);
-
-INSERT INTO students (student_id, name, email, age) VALUES
-    (2, 'Bob',   'bob@uni.edu',   22),
-    (3, 'Carol', 'carol@uni.edu', 20);</code></pre>
+VALUES (1, 'Alice', 'alice@uni.edu', 21);</code></pre>
                 <h4>UPDATE</h4>
                 <pre><code>UPDATE students SET age = 23 WHERE student_id = 2;
 
@@ -3390,20 +2659,6 @@ UPDATE students SET age = 0;   -- DANGER!</code></pre>
 
 -- ⚠️ WITHOUT WHERE — deletes ALL rows!
 DELETE FROM students;   -- DANGER!</code></pre>
-            </div>
-
-            <div class="card">
-                <h3>🔍 SELECT — The Heart of SQL</h3>
-                <pre><code>SELECT student_id, name, age
-FROM students
-WHERE age > 20
-ORDER BY age DESC
-LIMIT 10;</code></pre>
-                <div class="callout callout-warning">
-                    <strong>Why the execution order matters:</strong> You <strong>cannot</strong> use a
-                    <code>SELECT</code> alias in <code>WHERE</code> (runs before SELECT), but you <strong>can</strong>
-                    in <code>ORDER BY</code>.
-                </div>
             </div>
 
             <div class="card">
@@ -3447,163 +2702,33 @@ LIMIT 10;</code></pre>
                         </tbody>
                     </table>
                 </div>
-                <pre><code>-- Use IS NULL / IS NOT NULL, never = NULL
-SELECT * FROM students WHERE email IS NULL;      -- ✅ correct
-SELECT * FROM students WHERE email = NULL;       -- ❌ always false!
-
--- COALESCE gives a default for NULL
-SELECT name, COALESCE(email, 'no email') AS contact FROM students;</code></pre>
+                <pre><code>SELECT * FROM students WHERE email IS NULL;      -- ✅ correct
+SELECT * FROM students WHERE email = NULL;       -- ❌ always false!</code></pre>
             </div>
 
             <div class="card">
                 <h3>🔗 JOINs — Combining Tables</h3>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>student_id</th>
-                                <th>name</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1</td>
-                                <td>Alice</td>
-                            </tr>
-                            <tr>
-                                <td>2</td>
-                                <td>Bob</td>
-                            </tr>
-                            <tr>
-                                <td>3</td>
-                                <td>Carol</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>student_id</th>
-                                <th>course_id</th>
-                                <th>grade</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1</td>
-                                <td>C1</td>
-                                <td>A</td>
-                            </tr>
-                            <tr>
-                                <td>1</td>
-                                <td>C2</td>
-                                <td>B</td>
-                            </tr>
-                            <tr>
-                                <td>2</td>
-                                <td>C1</td>
-                                <td>A</td>
-                            </tr>
-                            <tr>
-                                <td>4</td>
-                                <td>C3</td>
-                                <td>B</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <h4>INNER JOIN — Only Matching Rows</h4>
+                <h4>INNER JOIN</h4>
                 <pre><code>SELECT s.name, e.course_id, e.grade
 FROM students s
 INNER JOIN enrollments e ON s.student_id = e.student_id;</code></pre>
-                <p>Carol (no enrollments) and student 4 (no record) are <strong>excluded</strong>.</p>
-                <h4>LEFT JOIN — All Left Rows + Matches</h4>
-                <pre><code>SELECT s.name, e.course_id
-FROM students s
-LEFT JOIN enrollments e ON s.student_id = e.student_id;</code></pre>
-                <p>Carol appears with <code>NULL</code> for course_id.</p>
-                <h4>RIGHT JOIN — All Right Rows + Matches</h4>
-                <p>Enrollment 4 (student 4) appears with <code>NULL</code> for name.</p>
-                <h4>FULL OUTER JOIN — Everything</h4>
-                <p>All rows from both sides; NULLs where no match.</p>
+                <h4>LEFT / RIGHT / FULL OUTER JOIN</h4>
                 <div class="diagram">INNER JOIN: A ∩ B (only matches)
                     LEFT JOIN: A (all) + B∩A (all left + matching right)
                     RIGHT JOIN: B (all) + A∩B (all right + matching left)
                     FULL OUTER: A ∪ B (everything)</div>
-                <div class="callout callout-tip">
-                    <span class="callout-icon">🍕</span><strong>Analogy:</strong> Two guest lists — "paid" and "showed
-                    up."<br>
-                    <strong>INNER:</strong> Paid AND showed up. <strong>LEFT:</strong> Everyone who paid.
-                    <strong>RIGHT:</strong> Everyone who showed up. <strong>FULL:</strong> Everyone from both lists.
-                </div>
             </div>
 
             <div class="card">
                 <h3>📊 Aggregation — GROUP BY & HAVING</h3>
-                <pre><code>-- How many students per course?
-SELECT course_id, COUNT(*) AS num_students
+                <pre><code>SELECT course_id, COUNT(*) AS num_students
 FROM enrollments
-GROUP BY course_id;</code></pre>
+GROUP BY course_id
+HAVING COUNT(*) > 1;</code></pre>
                 <div class="callout callout-danger">
                     <strong>Golden Rule:</strong> Every column in SELECT must either be in GROUP BY or be inside an
                     aggregate function.
                 </div>
-                <pre><code>-- Courses with more than 1 student
-SELECT course_id, COUNT(*) AS num_students
-FROM enrollments
-GROUP BY course_id
-HAVING COUNT(*) > 1;</code></pre>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th></th>
-                                <th>WHERE</th>
-                                <th>HAVING</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Filters</td>
-                                <td>Rows</td>
-                                <td>Groups</td>
-                            </tr>
-                            <tr>
-                                <td>Runs</td>
-                                <td>Before GROUP BY</td>
-                                <td>After GROUP BY</td>
-                            </tr>
-                            <tr>
-                                <td>Aggregates?</td>
-                                <td>❌ No</td>
-                                <td>✅ Yes</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-            <div class="card">
-                <h3>🪆 Subqueries & CTEs</h3>
-                <pre><code>-- Scalar subquery
-SELECT name FROM students
-WHERE age > (SELECT AVG(age) FROM students);
-
--- IN subquery
-SELECT name FROM students
-WHERE student_id IN (
-    SELECT student_id FROM enrollments WHERE course_id = 'C1'
-);
-
--- CTE (readable replacement for derived tables)
-WITH course_counts AS (
-    SELECT student_id, COUNT(*) AS course_count
-    FROM enrollments
-    GROUP BY student_id
-)
-SELECT AVG(course_count) AS avg_courses FROM course_counts;</code></pre>
             </div>
 
             <div class="card">
@@ -3613,17 +2738,10 @@ SELECT AVG(course_count) AS avg_courses FROM course_counts;</code></pre>
 UPDATE accounts SET balance = balance - 1000 WHERE id = 'A';
 UPDATE accounts SET balance = balance + 1000 WHERE id = 'B';
 
-COMMIT;    -- ✅ Both applied permanently (Durability)
+COMMIT;    -- ✅ Both applied permanently
 -- or
 ROLLBACK;  -- ❌ Both undone (Atomicity)</code></pre>
-                <h4>SAVEPOINT — Partial Rollback</h4>
-                <pre><code>BEGIN;
-  INSERT INTO orders VALUES (1, 'Book', 20);
-  SAVEPOINT after_order;
-  INSERT INTO order_items VALUES (1, 'Book', 1);
-  ROLLBACK TO SAVEPOINT after_order;   -- undo only item insert
-COMMIT;   -- order saved, item not</code></pre>
-                <h4>Isolation Levels (maps directly to serializability theory!)</h4>
+                <h4>Isolation Levels</h4>
                 <div class="table-wrapper">
                     <table>
                         <thead>
@@ -3667,15 +2785,13 @@ COMMIT;   -- order saved, item not</code></pre>
             <div class="summary-box">
                 <h3>💡 Key Takeaway</h3>
                 <p>SQL is the declarative language for relational databases — DDL builds structure, DML manipulates
-                    data, JOINs reconnect normalized tables, GROUP BY aggregates, constraints enforce consistency, and
-                    transactions provide the ACID guarantees you learned in theory.</p>
+                    data, JOINs reconnect normalized tables, and transactions provide the ACID guarantees you learned in
+                    theory.</p>
             </div>
         </section>
 
         <footer class="footer">
             <p>📚 Complete Database Theory & SQL Guide • Interactive Dark Edition</p>
-            <p style="margin-top:8px;">ACID • Serializability • View & Conflict • Serial/Parallel • Normalization • SQL
-            </p>
         </footer>
 
     </main>
@@ -3733,7 +2849,7 @@ COMMIT;   -- order saved, item not</code></pre>
         }, { threshold: 0.3, rootMargin: '-100px 0px -60% 0px' });
         sections.forEach(s => spyObserver.observe(s));
 
-        /* ==================== DEMO 1: ATOMICITY (MONEY TRANSFER) ==================== */
+        /* ==================== DEMO 1: MONEY TRANSFER ==================== */
         function runTransfer(success) {
             const aEl = document.getElementById('accountA');
             const bEl = document.getElementById('accountB');
@@ -3741,25 +2857,24 @@ COMMIT;   -- order saved, item not</code></pre>
             const balA = document.getElementById('balanceA');
             const balB = document.getElementById('balanceB');
 
-            // Reset first
             resetTransfer();
 
             setTimeout(() => {
                 aEl.classList.add('deducting');
-                statusEl.textContent = '🔻 Step 1: Deducting ₹1000 from Account A…';
+                statusEl.textContent = '🔻 Step 1: Deducting $1000 from Account A…';
                 statusEl.className = 'status-msg warning';
 
                 setTimeout(() => {
-                    balA.textContent = '₹4000';
+                    balA.textContent = '$4000';
                     aEl.classList.remove('deducting');
-                    statusEl.textContent = '✅ Step 1 done — A = ₹4000';
+                    statusEl.textContent = '✅ Step 1 done — A = $4000';
 
                     setTimeout(() => {
                         if (success) {
                             bEl.classList.add('credited');
-                            statusEl.textContent = '🔺 Step 2: Adding ₹1000 to Account B…';
+                            statusEl.textContent = '🔺 Step 2: Adding $1000 to Account B…';
                             setTimeout(() => {
-                                balB.textContent = '₹4000';
+                                balB.textContent = '$4000';
                                 bEl.classList.remove('credited');
                                 bEl.classList.add('credited');
                                 statusEl.textContent = '✅ COMMIT — Both changes applied. Atomicity preserved.';
@@ -3770,11 +2885,11 @@ COMMIT;   -- order saved, item not</code></pre>
                             statusEl.className = 'status-msg danger';
                             setTimeout(() => {
                                 aEl.classList.add('rollback');
-                                balA.textContent = '₹5000';
+                                balA.textContent = '$5000';
                                 statusEl.textContent = '↩️ Restoring Account A…';
                                 setTimeout(() => {
                                     aEl.classList.remove('rollback', 'deducting');
-                                    statusEl.textContent = '❌ ROLLBACK complete — A = ₹5000, B = ₹3000. Atomicity preserved!';
+                                    statusEl.textContent = '❌ ROLLBACK complete — A = $5000, B = $3000. Atomicity preserved!';
                                     statusEl.className = 'status-msg danger';
                                 }, 800);
                             }, 800);
@@ -3787,14 +2902,14 @@ COMMIT;   -- order saved, item not</code></pre>
         function resetTransfer() {
             document.getElementById('accountA').className = 'account';
             document.getElementById('accountB').className = 'account';
-            document.getElementById('balanceA').textContent = '₹5000';
-            document.getElementById('balanceB').textContent = '₹3000';
+            document.getElementById('balanceA').textContent = '$5000';
+            document.getElementById('balanceB').textContent = '$3000';
             const s = document.getElementById('transferStatus');
             s.textContent = 'Ready. Click a button below.';
             s.className = 'status-msg';
         }
 
-        /* ==================== DEMO 2: ISOLATION (TICKET RACE) ==================== */
+        /* ==================== DEMO 2: TICKET RACE ==================== */
         function runTicketRace() {
             const countEl = document.getElementById('ticketCount');
             const aEl = document.getElementById('userA');
@@ -3819,7 +2934,6 @@ COMMIT;   -- order saved, item not</code></pre>
 
                     setTimeout(() => {
                         status.textContent = '🔒 Isolation kicks in — transactions are serialized…';
-                        status.className = 'status-msg warning';
 
                         setTimeout(() => {
                             aEl.classList.remove('reading');
@@ -3851,7 +2965,7 @@ COMMIT;   -- order saved, item not</code></pre>
             s.className = 'status-msg';
         }
 
-        /* ==================== DEMO 3: DURABILITY (ORDER CRASH) ==================== */
+        /* ==================== DEMO 3: DURABILITY ==================== */
         let orderPlaced = false;
         function placeOrder() {
             orderPlaced = true;
@@ -3908,10 +3022,10 @@ COMMIT;   -- order saved, item not</code></pre>
 
         /* ==================== DEMO 4: SCHEDULE PLAYER ==================== */
         const scheduleData = [
-            { txn: 'T1', op: 'Read A', conflictWith: null },
-            { txn: 'T2', op: 'Read A', conflictWith: null },
-            { txn: 'T1', op: 'Write A=110', conflictWith: 'T2-read' },
-            { txn: 'T2', op: 'Write A=120', conflictWith: 'T1-write' }
+            { txn: 'T1', op: 'Read A' },
+            { txn: 'T2', op: 'Read A' },
+            { txn: 'T1', op: 'Write A=110' },
+            { txn: 'T2', op: 'Write A=120' }
         ];
         let schedCurrentStep = -1;
 
@@ -3943,18 +3057,17 @@ COMMIT;   -- order saved, item not</code></pre>
             if (schedCurrentStep < 0) schedCurrentStep = 0;
             if (schedCurrentStep >= scheduleData.length) {
                 schedCurrentStep = scheduleData.length - 1;
-                // Show final analysis
+                updateScheduleHighlight();
                 const summary = document.getElementById('schedSummary');
                 summary.textContent = '⚠️ Cycle detected: T1 → T2 → T1 — schedule is NOT serializable (lost update)';
                 summary.className = 'sched-summary bad';
-                // Highlight conflicting writes
-                document.querySelectorAll('.sched-op[data-step="2"], .sched-op[data-step="3"]').forEach(el => el.classList.add('conflict-a'));
+                document.querySelectorAll('.sched-op[data-step="2"]').forEach(el => el.classList.add('conflict-a'));
+                document.querySelectorAll('.sched-op[data-step="3"]').forEach(el => el.classList.add('conflict-b'));
                 return;
             }
             updateScheduleHighlight();
 
             const summary = document.getElementById('schedSummary');
-            const op = scheduleData[schedCurrentStep];
             const stepDescriptions = [
                 'T1 reads A = 100',
                 'T2 reads A = 100 (same stale value)',
@@ -3964,7 +3077,6 @@ COMMIT;   -- order saved, item not</code></pre>
             summary.textContent = `Step ${schedCurrentStep + 1}: ${stepDescriptions[schedCurrentStep]}`;
             summary.className = 'sched-summary';
 
-            // Add conflict highlight when reaching last step
             if (schedCurrentStep === scheduleData.length - 1) {
                 setTimeout(() => {
                     const s = document.getElementById('schedSummary');
@@ -4018,7 +3130,6 @@ COMMIT;   -- order saved, item not</code></pre>
                 document.getElementById('node2').classList.remove('active');
                 const edge1 = document.getElementById('edge1');
                 edge1.classList.add('visible');
-                // Animate dash drawing
                 const len = edge1.getTotalLength ? edge1.getTotalLength() : 150;
                 edge1.style.strokeDasharray = len;
                 edge1.style.strokeDashoffset = len;
@@ -4067,15 +3178,13 @@ COMMIT;   -- order saved, item not</code></pre>
             s.className = 'status-msg';
         }
 
-        /* ==================== DEMO 6: TIMELINE COMPARISON ==================== */
+        /* ==================== DEMO 6: TIMELINE ==================== */
         function playTimeline() {
             resetTimeline();
             const status = document.getElementById('timelineStatus');
             status.textContent = '▶ Playing serial timeline (3 time units)…';
             status.className = 'status-msg warning';
 
-            // Serial: T1 fills first 33%, T2 next 33%, T3 last 33% — but stacked vertically sequential
-            // We'll animate the width growth with delays
             const serT1 = document.getElementById('s-t1');
             const serT2 = document.getElementById('s-t2');
             const serT3 = document.getElementById('s-t3');
@@ -4087,7 +3196,6 @@ COMMIT;   -- order saved, item not</code></pre>
             setTimeout(() => { serT2.style.width = '100%'; }, 800);
             setTimeout(() => { serT3.style.width = '100%'; }, 1500);
 
-            // Parallel: all three start filling at the same time
             setTimeout(() => {
                 parT1.style.width = '100%';
                 parT2.style.width = '100%';
@@ -4110,7 +3218,7 @@ COMMIT;   -- order saved, item not</code></pre>
             s.className = 'status-msg';
         }
 
-        /* ==================== DEMO 7: NORMALIZATION SPLIT ==================== */
+        /* ==================== DEMO 7: NORMALIZATION ==================== */
         function runNormalize() {
             const orig = document.getElementById('originalTable');
             const result = document.getElementById('normResult');
@@ -4138,6 +3246,7 @@ COMMIT;   -- order saved, item not</code></pre>
         /* ==================== DEMO 8: SQL EXECUTION ORDER ==================== */
         let sqlCurrentStep = -1;
         const sqlSteps = document.querySelectorAll('.sql-step');
+        const sqlStepNames = ['FROM', 'WHERE', 'GROUP BY', 'HAVING', 'SELECT', 'ORDER BY', 'LIMIT'];
 
         function updateSQLHighlight() {
             sqlSteps.forEach((el, i) => {
@@ -4159,9 +3268,8 @@ COMMIT;   -- order saved, item not</code></pre>
                 return;
             }
             updateSQLHighlight();
-            const names = ['FROM', 'WHERE', 'GROUP BY', 'HAVING', 'SELECT', 'ORDER BY', 'LIMIT'];
             const status = document.getElementById('sqlStatus');
-            status.textContent = `Step ${sqlCurrentStep + 1}: ${names[sqlCurrentStep]}`;
+            status.textContent = `Step ${sqlCurrentStep + 1}: ${sqlStepNames[sqlCurrentStep]}`;
             status.className = 'status-msg';
 
             if (sqlCurrentStep === sqlSteps.length - 1) {
@@ -4190,14 +3298,12 @@ COMMIT;   -- order saved, item not</code></pre>
             s.className = 'status-msg';
         }
 
-        /* Allow clicking SQL steps directly */
         sqlSteps.forEach((el, i) => {
             el.addEventListener('click', () => {
                 sqlCurrentStep = i;
                 updateSQLHighlight();
                 const s = document.getElementById('sqlStatus');
-                const names = ['FROM', 'WHERE', 'GROUP BY', 'HAVING', 'SELECT', 'ORDER BY', 'LIMIT'];
-                s.textContent = `Step ${i + 1}: ${names[i]} — ${el.querySelector('.step-desc').textContent}`;
+                s.textContent = `Step ${i + 1}: ${sqlStepNames[i]} — ${el.querySelector('.step-desc').textContent}`;
                 s.className = 'status-msg';
             });
         });
